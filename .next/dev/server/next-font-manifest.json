@@ -1,0 +1,16 @@
+{
+  "app": {
+    "[project]/App dummy/WeeApp/apps/vinyl-order/src/app/order/customize/page": [
+      "static/media/e8f2fbee2754df70-s.p.9b7a96b4.woff2"
+    ],
+    "[project]/App dummy/WeeApp/apps/vinyl-order/src/app/order/package/page": [
+      "static/media/e8f2fbee2754df70-s.p.9b7a96b4.woff2"
+    ],
+    "[project]/App dummy/WeeApp/apps/vinyl-order/src/app/page": [
+      "static/media/e8f2fbee2754df70-s.p.9b7a96b4.woff2"
+    ]
+  },
+  "appUsingSizeAdjust": true,
+  "pages": {},
+  "pagesUsingSizeAdjust": false
+}

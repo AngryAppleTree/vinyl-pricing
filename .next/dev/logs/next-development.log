@@ -1,0 +1,397 @@
+[00:00:00.777] Server  LOG      ✓ Ready in 539ms
+[00:00:02.670] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:02.670] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/" notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="/App dummy...">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <RootLayout>
+                        <html
+                          lang="en"
+-                         data-jetski-tab-id="213655523"
+                        >
+                  ...
+
+[00:31:07.422] Server  LOG      ✓ Compiled in 217ms
+[00:31:18.658] Server  LOG      ✓ Compiled in 53ms
+[00:31:30.695] Server  LOG      ✓ Compiled in 75ms
+[00:35:47.601] Server  LOG      ✓ Compiled in 196ms
+[00:36:02.301] Server  LOG      ✓ Compiled in 76ms
+[00:36:11.218] Server  LOG      ✓ Compiled in 139ms
+[00:36:39.958] Browser LOG     Selected: gatefold
+[00:38:40.311] Server  LOG      ✓ Compiled in 126ms
+[00:38:47.547] Server  LOG      ✓ Compiled in 57ms
+[00:39:16.528] Server  LOG      ✓ Compiled in 41ms
+[00:41:38.758] Server  LOG      ✓ Compiled in 136ms
+[00:41:50.497] Server  LOG      ✓ Compiled in 46ms
+[00:42:00.448] Server  LOG      ✓ Compiled in 297ms
+[00:43:04.312] Server  LOG      ✓ Compiled in 190ms
+[00:43:17.339] Server  LOG      ✓ Compiled in 140ms
+[00:43:45.983] Server  LOG      ✓ Compiled in 115ms
+[00:44:23.299] Server  LOG      ✓ Compiled in 75ms
+[00:44:32.549] Server  LOG      ✓ Compiled in 75ms
+[00:49:00.742] Server  LOG      ✓ Compiled in 220ms
+[00:49:09.987] Server  LOG      ✓ Compiled in 103ms
+[00:49:18.344] Server  LOG      ✓ Compiled in 67ms
+[00:50:25.027] Server  LOG      ✓ Compiled in 168ms
+[00:51:47.049] Server  LOG      ✓ Compiled in 178ms
+[00:51:56.943] Server  LOG      ✓ Compiled in 150ms
+[00:52:02.191] Browser LOG     Selected: band
+[00:52:02.670] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:52:02.791] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/order/cus..." notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="/App dummy...">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <RootLayout>
+                        <html
+                          lang="en"
+-                         data-jetski-tab-id="213655523"
+                        >
+                  ...
+
+[00:52:05.948] Server  LOG      ✓ Compiled in 197ms
+[00:53:17.251] Server  LOG      ✓ Compiled in 104ms
+[00:53:25.008] Server  LOG      ✓ Compiled in 94ms
+[00:56:23.261] Server  LOG      ✓ Compiled in 116ms
+[00:57:58.123] Server  LOG      ✓ Compiled in 54ms
+[01:05:15.033] Server  LOG      ✓ Compiled in 75ms
+[01:05:53.591] Server  LOG      ✓ Compiled in 126ms
+[01:05:53.696] Browser ERROR   ./App dummy/WeeApp/apps/vinyl-order/src/app/order/customize/page.tsx:208:14
+Parsing ecmascript source code failed
+  206 |     </div>
+  207 |
+> 208 |             </div >
+      |              ^^^^^^
+  209 |         </div >
+  210 |     );
+  211 | }
+
+Unterminated regexp literal
+
+Import traces:
+  Client Component Browser:
+    ./App dummy/WeeApp/apps/vinyl-order/src/app/order/customize/page.tsx [Client Component Browser]
+    ./App dummy/WeeApp/apps/vinyl-order/src/app/order/customize/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./App dummy/WeeApp/apps/vinyl-order/src/app/order/customize/page.tsx [Client Component SSR]
+    ./App dummy/WeeApp/apps/vinyl-order/src/app/order/customize/page.tsx [Server Component]
+[01:06:14.281] Browser ERROR   ./App dummy/WeeApp/apps/vinyl-order/src/app/order/customize/page.tsx:208:14
+Parsing ecmascript source code failed
+  206 |     </div>
+  207 |
+> 208 |             </div >
+      |              ^^^^^^
+  209 |         </div >
+  210 |     );
+  211 | }
+
+Unterminated regexp literal
+
+Import traces:
+  Client Component Browser:
+    ./App dummy/WeeApp/apps/vinyl-order/src/app/order/customize/page.tsx [Client Component Browser]
+    ./App dummy/WeeApp/apps/vinyl-order/src/app/order/customize/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./App dummy/WeeApp/apps/vinyl-order/src/app/order/customize/page.tsx [Client Component SSR]
+    ./App dummy/WeeApp/apps/vinyl-order/src/app/order/customize/page.tsx [Server Component]
+[01:07:10.804] Browser ERROR   ./App dummy/WeeApp/apps/vinyl-order/src/app/order/customize/page.tsx:208:14
+Parsing ecmascript source code failed
+  206 |     </div>
+  207 |
+> 208 |             </div >
+      |              ^^^^^^
+  209 |         </div >
+  210 |     );
+  211 | }
+
+Unterminated regexp literal
+
+Import traces:
+  Client Component Browser:
+    ./App dummy/WeeApp/apps/vinyl-order/src/app/order/customize/page.tsx [Client Component Browser]
+    ./App dummy/WeeApp/apps/vinyl-order/src/app/order/customize/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./App dummy/WeeApp/apps/vinyl-order/src/app/order/customize/page.tsx [Client Component SSR]
+    ./App dummy/WeeApp/apps/vinyl-order/src/app/order/customize/page.tsx [Server Component]
+[01:07:41.968] Server  LOG      ✓ Compiled in 211ms
+[01:07:42.077] Browser ERROR   ./App dummy/WeeApp/apps/vinyl-order/src/app/order/customize/page.tsx:154:15
+Parsing ecmascript source code failed
+  152 |                     );
+  153 |                 })}
+> 154 |     </section>
+      |               ^
+> 155 |
+      | ^
+> 156 |     {/* Colors */ }
+      | ^^^^^
+  157 |     <section className="mb-10">
+  158 |         <h3 className="text-lg font-bold mb-4 flex items-center gap-2">
+  159 |             <span className="w-6 h-6 rounded-full bg-primary text-black text-xs flex items-center justify-center">3</span>
+
+Expected '</', got 'jsx text (
+
+    )'
+
+Import traces:
+  Client Component Browser:
+    ./App dummy/WeeApp/apps/vinyl-order/src/app/order/customize/page.tsx [Client Component Browser]
+    ./App dummy/WeeApp/apps/vinyl-order/src/app/order/customize/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./App dummy/WeeApp/apps/vinyl-order/src/app/order/customize/page.tsx [Client Component SSR]
+    ./App dummy/WeeApp/apps/vinyl-order/src/app/order/customize/page.tsx [Server Component]
+[01:09:11.058] Server  LOG      ✓ Compiled in 129ms
+[01:09:11.161] Browser ERROR   ./App dummy/WeeApp/apps/vinyl-order/src/app/order/customize/page.tsx:301:1
+Parsing ecmascript source code failed
+  299 |             }
+  300 |
+> 301 | export default function CustomizePage() {
+      | ^^^^^^
+  302 |     return (
+  303 |             <main className="min-h-screen pt-24 pb-24 relative">
+  304 |                 {/* Background Ambience */}
+
+Expected '</', got 'export'
+
+Import traces:
+  Client Component Browser:
+    ./App dummy/WeeApp/apps/vinyl-order/src/app/order/customize/page.tsx [Client Component Browser]
+    ./App dummy/WeeApp/apps/vinyl-order/src/app/order/customize/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./App dummy/WeeApp/apps/vinyl-order/src/app/order/customize/page.tsx [Client Component SSR]
+    ./App dummy/WeeApp/apps/vinyl-order/src/app/order/customize/page.tsx [Server Component]
+[01:10:23.574] Browser ERROR   ./App dummy/WeeApp/apps/vinyl-order/src/app/order/customize/page.tsx:347:1
+Parsing ecmascript source code failed
+  345 |             }
+  346 |
+> 347 | export default function CustomizePage() {
+      | ^^^^^^
+  348 |     return (
+  349 |             <main className="min-h-screen pt-24 pb-24 relative">
+  350 |                 {/* Background Ambience */}
+
+Expected '</', got 'export'
+
+Import traces:
+  Client Component Browser:
+    ./App dummy/WeeApp/apps/vinyl-order/src/app/order/customize/page.tsx [Client Component Browser]
+    ./App dummy/WeeApp/apps/vinyl-order/src/app/order/customize/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./App dummy/WeeApp/apps/vinyl-order/src/app/order/customize/page.tsx [Client Component SSR]
+    ./App dummy/WeeApp/apps/vinyl-order/src/app/order/customize/page.tsx [Server Component]
+[01:11:16.110] Server  LOG      ✓ Compiled in 222ms
+[01:12:00.816] Browser ERROR   ./App dummy/WeeApp/apps/vinyl-order/src/app/order/customize/page.tsx:208:14
+Parsing ecmascript source code failed
+  206 |     </div>
+  207 |
+> 208 |             </div >
+      |              ^^^^^^
+  209 |         </div >
+  210 |     );
+  211 | }
+
+Unterminated regexp literal
+
+Import traces:
+  Client Component Browser:
+    ./App dummy/WeeApp/apps/vinyl-order/src/app/order/customize/page.tsx [Client Component Browser]
+    ./App dummy/WeeApp/apps/vinyl-order/src/app/order/customize/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./App dummy/WeeApp/apps/vinyl-order/src/app/order/customize/page.tsx [Client Component SSR]
+    ./App dummy/WeeApp/apps/vinyl-order/src/app/order/customize/page.tsx [Server Component]
+[01:12:00.816] Browser ERROR   ./App dummy/WeeApp/apps/vinyl-order/src/app/order/customize/page.tsx:208:14
+Parsing ecmascript source code failed
+  206 |     </div>
+  207 |
+> 208 |             </div >
+      |              ^^^^^^
+  209 |         </div >
+  210 |     );
+  211 | }
+
+Unterminated regexp literal
+
+Import traces:
+  Client Component Browser:
+    ./App dummy/WeeApp/apps/vinyl-order/src/app/order/customize/page.tsx [Client Component Browser]
+    ./App dummy/WeeApp/apps/vinyl-order/src/app/order/customize/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./App dummy/WeeApp/apps/vinyl-order/src/app/order/customize/page.tsx [Client Component SSR]
+    ./App dummy/WeeApp/apps/vinyl-order/src/app/order/customize/page.tsx [Server Component]
+[01:12:00.816] Browser ERROR   ./App dummy/WeeApp/apps/vinyl-order/src/app/order/customize/page.tsx:208:14
+Parsing ecmascript source code failed
+  206 |     </div>
+  207 |
+> 208 |             </div >
+      |              ^^^^^^
+  209 |         </div >
+  210 |     );
+  211 | }
+
+Unterminated regexp literal
+
+Import traces:
+  Client Component Browser:
+    ./App dummy/WeeApp/apps/vinyl-order/src/app/order/customize/page.tsx [Client Component Browser]
+    ./App dummy/WeeApp/apps/vinyl-order/src/app/order/customize/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./App dummy/WeeApp/apps/vinyl-order/src/app/order/customize/page.tsx [Client Component SSR]
+    ./App dummy/WeeApp/apps/vinyl-order/src/app/order/customize/page.tsx [Server Component]
+[01:12:00.816] Browser ERROR   ./App dummy/WeeApp/apps/vinyl-order/src/app/order/customize/page.tsx:154:15
+Parsing ecmascript source code failed
+  152 |                     );
+  153 |                 })}
+> 154 |     </section>
+      |               ^
+> 155 |
+      | ^
+> 156 |     {/* Colors */ }
+      | ^^^^^
+  157 |     <section className="mb-10">
+  158 |         <h3 className="text-lg font-bold mb-4 flex items-center gap-2">
+  159 |             <span className="w-6 h-6 rounded-full bg-primary text-black text-xs flex items-center justify-center">3</span>
+
+Expected '</', got 'jsx text (
+
+    )'
+
+Import traces:
+  Client Component Browser:
+    ./App dummy/WeeApp/apps/vinyl-order/src/app/order/customize/page.tsx [Client Component Browser]
+    ./App dummy/WeeApp/apps/vinyl-order/src/app/order/customize/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./App dummy/WeeApp/apps/vinyl-order/src/app/order/customize/page.tsx [Client Component SSR]
+    ./App dummy/WeeApp/apps/vinyl-order/src/app/order/customize/page.tsx [Server Component]
+[01:12:00.816] Browser ERROR   ./App dummy/WeeApp/apps/vinyl-order/src/app/order/customize/page.tsx:301:1
+Parsing ecmascript source code failed
+  299 |             }
+  300 |
+> 301 | export default function CustomizePage() {
+      | ^^^^^^
+  302 |     return (
+  303 |             <main className="min-h-screen pt-24 pb-24 relative">
+  304 |                 {/* Background Ambience */}
+
+Expected '</', got 'export'
+
+Import traces:
+  Client Component Browser:
+    ./App dummy/WeeApp/apps/vinyl-order/src/app/order/customize/page.tsx [Client Component Browser]
+    ./App dummy/WeeApp/apps/vinyl-order/src/app/order/customize/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./App dummy/WeeApp/apps/vinyl-order/src/app/order/customize/page.tsx [Client Component SSR]
+    ./App dummy/WeeApp/apps/vinyl-order/src/app/order/customize/page.tsx [Server Component]
+[01:12:00.816] Browser ERROR   ./App dummy/WeeApp/apps/vinyl-order/src/app/order/customize/page.tsx:347:1
+Parsing ecmascript source code failed
+  345 |             }
+  346 |
+> 347 | export default function CustomizePage() {
+      | ^^^^^^
+  348 |     return (
+  349 |             <main className="min-h-screen pt-24 pb-24 relative">
+  350 |                 {/* Background Ambience */}
+
+Expected '</', got 'export'
+
+Import traces:
+  Client Component Browser:
+    ./App dummy/WeeApp/apps/vinyl-order/src/app/order/customize/page.tsx [Client Component Browser]
+    ./App dummy/WeeApp/apps/vinyl-order/src/app/order/customize/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./App dummy/WeeApp/apps/vinyl-order/src/app/order/customize/page.tsx [Client Component SSR]
+    ./App dummy/WeeApp/apps/vinyl-order/src/app/order/customize/page.tsx [Server Component]
+[01:16:02.539] Server  LOG      ✓ Compiled in 203ms
+[01:18:55.635] Server  LOG      ✓ Compiled in 178ms
+[01:24:13.130] Browser LOG     Selected: band
+[01:24:13.797] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:24:13.918] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/order/cus..." notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="/App dummy...">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <RootLayout>
+                        <html
+                          lang="en"
+-                         data-jetski-tab-id="213655523"
+                        >
+                  ...
+
+[01:24:33.059] Server  LOG      ✓ Compiled in 144ms
